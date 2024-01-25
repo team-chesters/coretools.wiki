@@ -42,12 +42,9 @@ import { ... } from 'makeasy'
 
 ## Documentation
 
-Online documentation will be written on a [Github Wiki](...)[^1][^2].
-
+Online documentation will be written on a [Github Wiki](https://github.com/team-chesters/makeasy/wiki)
+* You can check the description and usage in each function code in the `src` folder.
+* The test code for each function can be found in the `test`  folder.
 
 ## License
 MIT
-
-[^1]: You can check the description and usage in each function code in the `src` folder.
-
-[^2]: The test code for each function can be found in the `test`  folder.
